@@ -1,19 +1,19 @@
 {
-    "version": "0.10.4",
+    "version": "0.10.5",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/goto/compass/releases/download/v0.10.4/compass_Windows_x86_64.zip",
+            "url": "https://github.com/goto/compass/releases/download/v0.10.5/compass_Windows_x86_64.zip",
             "bin": [
                 "compass.exe"
             ],
-            "hash": "ea05db0469ad84041d7e33481b66b9f5bed62fe2016d5723bffe2be04489fc80"
+            "hash": "1d191f141bb3375dfbdc22b42f5f2026ed3b594421221137ce62fd3798bffeab"
         },
         "arm64": {
-            "url": "https://github.com/goto/compass/releases/download/v0.10.4/compass_Windows_arm64.zip",
+            "url": "https://github.com/goto/compass/releases/download/v0.10.5/compass_Windows_arm64.zip",
             "bin": [
                 "compass.exe"
             ],
-            "hash": "39d85e143bf61ec4e091628315d9d693eae7ad443ecc3960239dd83a6ee52f0e"
+            "hash": "955f23d43fe335d4844f8718de4e6c1f9020dd989f8cb3fa126a113f3a7a0d44"
         }
     },
     "homepage": "https://github.com/goto/compass",
