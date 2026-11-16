@@ -1,19 +1,19 @@
 {
-    "version": "0.7.9",
+    "version": "0.7.10",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/goto/shield/releases/download/v0.7.9/shield_Windows_x86_64.tar.gz",
+            "url": "https://github.com/goto/shield/releases/download/v0.7.10/shield_Windows_x86_64.tar.gz",
             "bin": [
                 "shield.exe"
             ],
-            "hash": "5573c244289483392000a563b9159eaf4b5926dc9e43646e836ca799e8723a21"
+            "hash": "4620abb350fc912edb522147a8ab96270a4ecfb5f8e7c1e30f51fce938c364ab"
         },
         "arm64": {
-            "url": "https://github.com/goto/shield/releases/download/v0.7.9/shield_Windows_arm64.tar.gz",
+            "url": "https://github.com/goto/shield/releases/download/v0.7.10/shield_Windows_arm64.tar.gz",
             "bin": [
                 "shield.exe"
             ],
-            "hash": "512482471e9f51c0b4ac6179641a6f3b0925d13222b367fc596861ffda216e96"
+            "hash": "c59af4eed3a26efe82c33c20f4878790a1b20997a099052b034a9adec45cb623"
         }
     },
     "homepage": "https://github.com/goto/shield",
